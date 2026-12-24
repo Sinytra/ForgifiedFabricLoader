@@ -17,7 +17,7 @@ gradleutils.version {
     branches {
         suffixBranch()
         suffixExemptedBranch(versionMc)
-        suffixExemptedBranch("26.1.x")
+        suffixExemptedBranch("26.4.x")
     }
 }
 version = "${gradleutils.version}+$versionLoaderUpstream+$versionMc"
